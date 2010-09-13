@@ -2,4 +2,8 @@ Welcome to the NUbot's robocup wiki!
 
 Hopefully, we will use it ;)
 
-"I did!":robocup/getting-started
+"I did! (Getting Started)":robocup/getting-started
+"I did too! (Marketing)":robocup/marketing-and-other-activities
+
+For more information about the NUbots: Visit:
+ <a href="http://robots.newcastle.edu.au">NUbots Website</a>
