@@ -7,7 +7,7 @@ h1. Getting the Source Code
 # Copy this key and add it to your profile.
 # Clone the repository using the Clone address on the projects web page.
 
-h1. Required Programs
+h1. Required Software
 
 h2. "Qt SDK":QtSite
 
