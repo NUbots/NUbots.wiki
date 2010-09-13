@@ -1,0 +1,18 @@
+h1. Joint Orders
+
+p. As joint data is stored in vectors, you need to know the order of joints in the vector. The joints are ordered according to the following rules:
+* Top to Bottom
+* Left to Right
+
+p. The degrees of freedom for each joint are then ordered as 
+* Roll, Pitch, Yaw
+
+p. For example, the joint order might be HeadPitch, LShoulderRoll, LShoulderPitch, RShoulderRoll, RShoulderPitch, TorsoYaw, LHipRoll, LHipPitch, RHipRoll, RHipPitch.
+
+h1. Coordinate Orders
+
+p. As sensor data is stored in vectors, you need to know the order coordinates are stored in vectors. The order follows from the standard coordinate system.
+* [x, y, z] for cartesian sensors (accelerometer)
+* [roll, pitch, yaw] for angular sensors (gyro)
+* top to bottom, left to right, and front to back for tactile sensors (buttons)
+* [red, blue, green] for coloured sensors and actionators (leds)
