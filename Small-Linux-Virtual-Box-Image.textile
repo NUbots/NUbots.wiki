@@ -23,7 +23,7 @@ A handy feature to have is to use the VirtualBox's shared folders to mount the s
 # To compile the guest additions you will need to run @sudo aptitude install build-essential linux-headers-2.6.31-14-generic@
 # Mount the guest additions iso with @mount /dev/disk/by-label/VBOXADDITIONS_3.@. This will mount the cd-rom in @/cdrom@.
 # Run @sudo sh /cdrom/VBoxLinuxAdditions-x86.run@. 
-# Now edit your fstab with @sudo nano /etc/fstab@ and add the following line at the bottom @sharedname /home/robocup/code vboxsf defaults 0 0@.  
+# Now edit your fstab with @sudo nano /etc/fstab@ and add the following line at the bottom @sharedname /home/robocup/code vboxsf rw,uid=1000,gid=1000 0 0@.  
 
 h1. How to use the small virtual box image?
 * To open a very basic file manager run the following: @startx@ and then @xfe@.
