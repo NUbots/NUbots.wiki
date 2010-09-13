@@ -7,6 +7,9 @@
 * [4/8/2010]<b> Wauchope Information Night </b>
 <p> Kenny Hong (an Nubots associated member), visits Wauchope to present AIBOs at information night.</p>
 
+* [1/8/2010]<b>Article: EBE News</b>
+<p> A half page article is published about NUbots participation in Robocup 2010 in the Faculty's Newsletter (page 6). </p>
+
 * [23/6/2010]<b> UONS SCS Sub-Committee visits NUbots at Robocup</b>
 <p>UONS SCS Sub-Committee led a group of students to Suntec City Singapore to support our UONA NuBots team competing in the Robocup 2010 competition. "The overall experience helped us gain new insights into robotics.... It has been a rewarding and enriching experience to visit the RoboCup Competition.", Raymond Tham [Lecturer (IT), UoNS]. </p>
 
