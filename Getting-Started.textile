@@ -18,6 +18,7 @@ The "Qt SDK":QtSite has been used to develop the NUview program used for debuggi
 h2. "zlib":zlibSite
 
 The "zlib library":zlibSite is used by our software for compression. Many computers already have this library installed and will work without any problems. However if this is not the case, the source code and zlib libraries for your platform are available from "*Here*":zlibSite.
+Some systems may also require the header files to be placed into the include directory of the compilier.
 
 [zlibSite]http://www.zlib.net/
 
