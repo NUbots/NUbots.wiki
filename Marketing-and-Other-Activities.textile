@@ -1,8 +1,11 @@
-* [28/8/2010]<b> The University Of Newcastle Open Day</b>
+* [28/8/2010]<b> The University Of Newcastle Open Day [Callaghan]</b>
 <p> Two Information sessions are scheduled to be delivered with a NAOs and AIBOs.</p>
 
+* [21/8/2010]<b> The University Of Newcastle Open Day [Ourimbar]</b>
+<p> Kenny Hong (an Nubots associated member), presents at The University Of Newcastle open day in Ourimbar with AIBOs.</p>
+
 * [4/8/2010]<b> Wauchope Information Night </b>
-<p> Kenny Hong (an Nubots associated member) visits Wauchope to present AIBOs at information night.</p>
+<p> Kenny Hong (an Nubots associated member), visits Wauchope to present AIBOs at information night.</p>
 
 * [16/6/2010]<b> 2NUR FM Live Breakfast Radio Interview </b>
 <p> A live broadcast interview was conducted with Nubots' deputy team leader Aaron Wong, on the challenges of Robocup, and the road to Singapore. </p>
