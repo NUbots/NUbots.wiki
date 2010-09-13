@@ -1,1 +1,3 @@
-Welcome to the robocup wiki!
+Welcome to the NUbot's robocup wiki!
+
+Hopefully, we will use it ;)
