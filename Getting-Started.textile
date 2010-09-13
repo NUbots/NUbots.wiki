@@ -30,7 +30,7 @@ The boost c++ libraries are required and may need to be installed. Information i
 
 h2. "Bonjour":bonjourSite
 
-The "*Bonjour Libraries*":bonjourSite are required for use in the NUview Application. Mac OS X systems should come with it pre-installed. Linux systems have a native zero-config system callled "*Avahi*":avahiSite with a bonjour compatability layer, this is often pre-installed under many distributions. Windows systems require the "*Bonjour SDK for Windows*":bonjourSite. Furthermore when compiling under Windows using "*MinGW*":minGWSite a new set of libraries are required, these have been compiled are available "*here*":bonjourLibsSite.
+The "*Bonjour Libraries*":bonjourSite are required for use in the NUview Application. Mac OS X systems should come with it pre-installed. Linux systems have a native zero-config system callled "*Avahi*":avahiSite with a bonjour compatability layer, this is often pre-installed under many distributions. Windows systems require the "*Bonjour SDK for Windows*":bonjourSite. Furthermore when compiling under Windows using "*MinGW*":minGWSite a new set of libraries are required, these have been compiled and are available "*here*":bonjourLibsSite.
 
 [bonjourSite]http://developer.apple.com/networking/bonjour/
 [avahiSite]http://avahi.org/
