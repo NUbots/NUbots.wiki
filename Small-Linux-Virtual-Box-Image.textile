@@ -14,14 +14,16 @@ Now we have an _awesome_ Linux OS, we need to set up Aldebaran's SDK and the cro
 # Copy the sdk and cross-compiler with a command like @scp -rC robocup@computer.local:/Desktop/aldebaran-sdk-v1.6.0-linux naoqi@. The sdk and cross compiler combined are about 1GB.
 # Add the @export AL_DIR=/home/robocup/naoqi@ to your .profile.
 
+Now we need to install the following things to work with the code
+# Install cmake with @sudo aptitude install cmake@
+
 At this stage you have everything you need to compile code for the NAO. The image will be about 2.6GB.
 
 A handy feature to have is to use the VirtualBox's shared folders to mount the source directory on the host inside the guest. To do this means you need to install the VirtualBox's guest additions. This means you will need to install a bunch of packages, and this will take up a fair amount of disk space. Decide for your self whether you want to use this feature.
 # To compile the guest additions you will need to run @sudo aptitude install build-essential linux-headers-2.6.31-14-generic@
 # Mount the guest additions iso with @mount /dev/disk/by-label/VBOXADDITIONS_3.@. This will mount the cd-rom in @/cdrom@.
 # Run @sudo sh /cdrom/VBoxLinuxAdditions-x86.run@. 
-# Now edit your fstab with @sudo nano /etc/fstab@ and add the following line at the bottom @sharedname /home/robocup/code vboxsf defaults 0 0@. 
-
+# Now edit your fstab with @sudo nano /etc/fstab@ and add the following line at the bottom @sharedname /home/robocup/code vboxsf defaults 0 0@.  
 
 h1. How to use the small virtual box image?
 * To open a very basic file manager run the following: @startx@ and then @xfe@.
