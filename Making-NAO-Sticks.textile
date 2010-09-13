@@ -13,4 +13,6 @@ To copy an existing stick, unmount the stick, then find where in @/dev/@ the sti
 
 h1. Flashing a stick
 
-Aldebaran's flash-usbstick scripts will work with images they provide and images made with following the above. On linux flash the stick using @ sudo ./flash-usbstick ../../nunao-robocup-1.6.0.ext3.gz@.
+Aldebaran's flash-usbstick scripts will work with images they provide and images made with following the above. On linux flash the stick using @sudo ./flash-usbstick ../../nunao-robocup-1.6.0.ext3.gz@.
+
+Following a stick flash you will need to change the stick's name/playernumber. 
