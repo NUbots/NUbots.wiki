@@ -1,14 +1,17 @@
 * [28/8/2010]<b> The University Of Newcastle Open Day [Callaghan]</b>
 <p> Two Information sessions are scheduled to be delivered with a NAOs and AIBOs.</p>
 
-* [21/8/2010]<b> The University Of Newcastle Open Day [Ourimbar]</b>
-<p> Kenny Hong (an Nubots associated member), presents at The University Of Newcastle open day in Ourimbar with AIBOs.</p>
+* [21/8/2010]<b> The University Of Newcastle Open Day [Ourimbah]</b>
+<p> Kenny Hong (an Nubots associated member), presents at The University Of Newcastle open day in Ourimbah with AIBOs.</p>
 
 * [4/8/2010]<b> Wauchope Information Night </b>
 <p> Kenny Hong (an Nubots associated member), visits Wauchope to present AIBOs at information night.</p>
 
 * [1/8/2010]<b>Article: EBE News</b>
 <p> A half page article is published about NUbots participation in Robocup 2010 in the Faculty's Newsletter (page 6). </p>
+
+* [24/6/2010]<b>NAO Robots at UONS (PSB) Booth</b>
+<p> Live demonstrations of NAO robots were given at the PSB booth in the Suntec venue by deputy leader Aaron Wong, during the finals at Robocup 2010. These attracted attention, giving hands on experience and  insights into robotics to interested people of all ages.</p>
 
 * [23/6/2010]<b> UONS SCS Sub-Committee visits NUbots at Robocup</b>
 <p>UONS SCS Sub-Committee led a group of students to Suntec City Singapore to support our UONA NuBots team competing in the Robocup 2010 competition. "The overall experience helped us gain new insights into robotics.... It has been a rewarding and enriching experience to visit the RoboCup Competition.", Raymond Tham [Lecturer (IT), UoNS]. </p>
