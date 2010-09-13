@@ -1,7 +1,7 @@
 * [26/03/2010 and 28/03/2010 ] <b>The Newcastle Show 2010</b>
-<p> A presentation was given at The Newcastle Show During the presentation about about the AIBOs and NAO robots. The Dancing AIBOs were also featured. During the show we sent the team members and robots down to the audience to have an up-close encounter, which the children thoroughly enjoyed. </p>
-<p> After the presentation we went inside to the Newcastle University static stall, ran by Adam Elhindi, where a NAO robot chased a ball in front of the stall. That section was a great success, attracting lots of bystanders and people asking plenty of interesting questions. We were able to personally talk to people and answer questions, while promoting research and the electrical engineering school.</p>
-<p> The TV that was hired was moved from the outdoor stage. A Laptop was installed on the TV at the static stall which played videos of our practice games, which is attracting plenty of attention. </p>
+<p> A presentation was given at The Newcastle Show During the presentation about about the AIBOs and NAO robots. The Dancing AIBOs were also featured. During the show we sent the team members and robots down to the audience to have an up-close encounter, which the children thoroughly enjoyed. 
+After the presentation we went inside to the Newcastle University static stall, ran by Adam Elhindi, where a NAO robot chased a ball in front of the stall. That section was a great success, attracting lots of bystanders and people asking plenty of interesting questions. We were able to personally talk to people and answer questions, while promoting research and the electrical engineering school.
+The TV that was hired was moved from the outdoor stage. A Laptop was installed on the TV at the static stall which played videos of our practice games, which is attracting plenty of attention. </p>
 
 * [05/03/2010] <b>Marketing Presentation: Gordan Primary School:</b>
 <p>Associated NUbots student project member, Kenny Hong, and marketing member presents Sony AIBO to students at Gordan Primary School.</p>
