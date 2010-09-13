@@ -3,7 +3,7 @@ h1. Units
 The metric units used in the code are as follows.
 
 table{border:1px solid black}.
-{background:#ddd}.|Measurement|Units|
+{background:#ddd}.|_.Measurement|_.Units|
 |Distance|cm|
 |Velocity|cm/s|
 |Acceleration|cm/s[^2^]|
