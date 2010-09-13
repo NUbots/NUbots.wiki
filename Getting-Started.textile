@@ -30,7 +30,7 @@ The boost c++ libraries are required and may need to be installed. Information i
 
 h2. "pthreads":pthreadSite
 
-The pthread library is used within the code. On Mac OSX and linux will will already be available. Under Windows the header and lib files are included as a part of the Qt Installation. However the dll file used at run time may not be. The file required is *pthreadGC2.dll* and can be downloaded "*here*":pthreadDownload.
+The pthread library is used within the code. On Mac OS X and linux will will already be available. Under Windows the header and lib files are included as a part of the Qt Installation. However the dll file used at run time may not be. The file required is *pthreadGC2.dll* and can be downloaded "*here*":pthreadDownload.
 
 [pthreadSite]http://sourceware.org/pthreads-win32/
 [pthreadDownload]ftp://sourceware.org/pub/pthreads-win32/dll-latest/lib/
