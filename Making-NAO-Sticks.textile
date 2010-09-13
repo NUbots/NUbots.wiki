@@ -10,7 +10,9 @@ There are several changes that need to be made to the default image supplied by 
 
 h1. Copying a stick
 
-To copy an existing stick, unmount the stick, then find where in @/dev/@ the stick is, usually the stick will simply be @/dev/sdb@ on linux or @/dev/disk1@ on Mac OS but make sure. The following command will do a binary copy @dd if=/dev/sdb of=nunao-robocup-1.6.X.ext3 bs=16k skip=1 conv=notrunc@
+To copy an existing stick, unmount the stick, then find where in @/dev/@ the stick is, usually the stick will simply be @/dev/sdb@ on linux or @/dev/disk1@ on Mac OS but make sure. The following command will do a binary copy @dd if=/dev/sdb of=nunao-robocup-1.6.X.ext3 bs=16k skip=1 conv=notrunc@.
+
+You then need to gzip the new image with @gzip nunao-robocup-1.6.X.ext3 nunao-robocup-1.6.X.ext3.gz@.
 
 h1. Flashing a stick
 
