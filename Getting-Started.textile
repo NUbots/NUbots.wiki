@@ -24,7 +24,7 @@ Some systems may also require the header files to be placed into the include dir
 
 h2. "Boost C++ Libraries":boostSite
 
-The boost c++ libraries are required and may need to be installed. Information is available on the "*Boost Libraries web page*":boostSite. Please install them to the default locations and hopefully everything should work ok.
+The boost c++ libraries are required and may need to be installed. Information is available on the "*Boost Libraries web page*":boostSite. A windows installer can also be found "*here*":http://www.boostpro.com/download. Please install them to the default locations and hopefully everything should work ok.
 
 [boostSite]http://www.boost.org/
 
