@@ -17,3 +17,11 @@ table{border:1px solid black}.
 |Current|Amperes|A|
 |Power|Watts|W|
 |Energy|Joules|J|
+
+h1. Doxygen
+
+Single line brief comments have the form:
+@//! My brief comment@
+
+Multiple line comments have the form:
+@/*! My multiline comment */@
