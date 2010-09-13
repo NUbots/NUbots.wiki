@@ -1,5 +1,8 @@
+* [31/8/2010]<b> Lab Visit: A/Prof Michael Heimlich </b>
+<p>A/Prof  Michael Heimlich is a leading research professor at Macquarie University, Sydney, NSW. He recently mentored a team of high school students in Sydney in the design and competing in a new Robotics Soccer Competition in US, which returned successfully to Australia.  A/Prof  Michael Heimlich gave a presentation followed by a tour of the Newcastle Robotics Laboratory. </p>
+
 * [28/8/2010]<b> The University Of Newcastle Open Day [Callaghan]</b>
-<p> Two Information sessions are scheduled to be delivered with a NAOs and AIBOs.</p>
+<p> The NUbots gave two presentations detailing the past accomplishments, software system and plenty of video footage from this year and past years competitions. A live demonstration of highly advanced Aldebaran NAO robots on a full sized soccer field was presented to the audience. These robots were able to score at least 3 times during each of the demonstrations. AIBOs were also presented during these presentations. AIBOs danced to many songs, which also prompted many questions on how they work, etc. There were also photo opportunities with the robots, and a chance for people to have a general discussion with the team. Over all there was over 100 people that attended the presentations. With the audience throughly enjoyed the presentation. </p>
 
 * [21/8/2010]<b> The University Of Newcastle Open Day [Ourimbah]</b>
 <p> Kenny Hong (an Nubots associated member), presents at The University Of Newcastle open day in Ourimbah with AIBOs.</p>
