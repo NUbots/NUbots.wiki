@@ -2,4 +2,4 @@ Welcome to the NUbot's robocup wiki!
 
 Hopefully, we will use it ;)
 
-"I did!":getting-started
+[["I did!":getting-started]]
