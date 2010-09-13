@@ -1,0 +1,12 @@
+h1. How to make a small virtual box image?
+
+I have made a small virtual box image capable of compiling the code for the NAO. The steps I used to make the image are as follows:
+# Download the "Alternate Install" CD for Ubuntu, and attached it to the virtual box's CD drive.
+# At the welcome screen press F4, and select install command line system. 
+# Following the on screen installation instructions.
+# Run the following command @sudo aptitude update@. 
+# Run the following command @sudo aptitude install fluxbox xorg slim xfe@.
+# Run the following command @sudo aptitude install avahi-daemon@.
+
+h1. How to use the small virtual box image?
+* To open a very basic file manager run the following: @startx@ and then @xfe@.
