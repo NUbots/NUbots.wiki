@@ -5,8 +5,14 @@ I have made a small virtual box image capable of compiling the code for the NAO.
 # At the welcome screen press F4, and select install command line system. 
 # Following the on screen installation instructions.
 # Run the following command @sudo aptitude update@. 
-# Run the following command @sudo aptitude install fluxbox xorg slim xfe@.
+# Run the following command @sudo aptitude install fluxbox xorg slim xfe@. You can skip this step if you don't want any graphics. You can also swap @xfe@ for @nautilus@ for a more familiar interface.
 # Run the following command @sudo aptitude install avahi-daemon@.
+
+Now we have an _awesome_ Linux OS, we need to set up Aldebaran's SDK and the cross-compiler.
+# Download the SDK and the cross-compiler from Aldebaran's website.
+# Put the cross-compiler in side the sdk in a new directory called crosstoolchain
+# Copy the sdk and cross-compiler with a command like @scp -rC robocup@computer.local:/Desktop/aldebaran-sdk-v1.6.0-linux naoqi@. The sdk and cross compiler combined are about 1GB.
+# Add the @export AL_DIR=/home/robocup/naoqi@ to your .profile.
 
 h1. How to use the small virtual box image?
 * To open a very basic file manager run the following: @startx@ and then @xfe@.
