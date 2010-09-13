@@ -3,19 +3,18 @@ h1. Units
 The metric units used in the code are as follows.
 
 table{border:1px solid black}.
-{background:#ddd}.|_.Measurement|_.Units|
-|Distance|cm|
-|Velocity|cm·s[^-1^]|
-|Acceleration|cm·s[^-2^]|
-|Angle|rad|
-|Anglular Velocity|rad·s[^-1^]|
-|Anglular Acceleration|rad·s[^-2^]|
-|Force|Newtons|
-|Temperature|°C|
-|Gain|0-100%|
-|Colour|RGB|
-|Voltage|Volts|
-|Current|Amps|
-|Power|Watts|
-|Energy|Joules|
-|Switch Values|0(Off)-1(On)|
+{background:#ddd}.|_.Measurement|_.Units|_.Symbol|
+|Distance|Centimeter|cm|
+|Velocity|Centimeters per second|cm·s[^-1^]|
+|Acceleration|Centimeters per second[^2^]|cm·s[^-2^]|
+|Angle|Radians|rad|
+|Anglular Velocity|Radians per second|rad·s[^-1^]|
+|Anglular Acceleration|Radians per second[^2^]|rad·s[^-2^]|
+|Force|Newtons|N|
+|Temperature|Degrees Celcius|°C|
+|Gain|Percentage|%|
+|Colour|RGB|RGB|
+|Voltage|Volts|V|
+|Current|Amperes|A|
+|Power|Watts|W|
+|Energy|Joules|J|
