@@ -1,3 +1,9 @@
+*[6/5/2010] <b>Barker College Visit<\b>
+<p>  Associated NUbots student project member, Kenny Hong presents AIBOs in a promotion of School of Engineering and Computer Science at Barker College in North Sydney</p>
+
+* [1/5/2010] <b>UNSW Visit University Of Newcastle</b>
+<p> Representatives of rUNSWift (UNSW) attended an unofficial practice game with NUbots at Newcastle University. This aim was to encourage and enable new students to see the results of advanced research into the area of robotics and a display of state of the art technology.</p>
+
 * [26/03/2010 and 28/03/2010 ] <b>The Newcastle Show 2010</b>
 <p> A presentation was given at The Newcastle Show During the presentation about about the AIBOs and NAO robots. The Dancing AIBOs were also featured. During the show we sent the team members and robots down to the audience to have an up-close encounter, which the children thoroughly enjoyed. 
 After the presentation we went inside to the Newcastle University static stall, ran by Adam Elhindi, where a NAO robot chased a ball in front of the stall. That section was a great success, attracting lots of bystanders and people asking plenty of interesting questions. We were able to personally talk to people and answer questions, while promoting research and the electrical engineering school.
@@ -5,7 +11,7 @@ The TV that was hired was moved from the outdoor stage. A Laptop was installed o
          ** Link: <a href="http://www.newcastleshow.com.au/page12501/2010-Attractions_2010-Daily-Planner.aspx"> The NAB Newcastle Regional Show - 2010 Program</a> 
 
 * [05/03/2010] <b>Marketing Presentation: Gordan Primary School:</b>
-<p>Associated NUbots student project member, Kenny Hong, and marketing member presents Sony AIBO to students at Gordan Primary School.</p>
+<p> Associated NUbots student project member, Kenny Hong, and marketing member presents Sony AIBO to students at Gordan Primary School.</p>
 
 * [05/03/2010] <b>Making Educational Goals Sustainable (MEG's):</b>
 <p> NUbots assist Making Educational Goals Sustainable (MEG's) with hardware (SONY AIBO) for demonstration and presentation (given by Peter Turner). This year there are two MEG's days schedule for Semester 1, these are this Friday (5/3, Gorokan High) and the following Friday (12/3 Kurri High).</p>
