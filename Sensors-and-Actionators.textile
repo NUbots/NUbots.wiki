@@ -8,7 +8,7 @@ h1. How do I Sense Something?
 
 p. Everything that is sensed is put into a NUSensorsData. There is a (single) NUSensorsData instance available to each module. 
 
-You can extract data from the class using the get methods, where a vector is updated the order will be according to [[Joint Orders|Sensors and Actionators#jointorders]] and [[Coordinate Orders|Sensors and Actionators#coordorders]]. For example, get a single joint position with @getJointPosition(joint_id_t jointid, float& position)@ or get a vector of them using @getJointPositions(bodypart_id_t bodypart, vector<float>& positions)@.
+You can extract data from the class using the get methods, where a vector is updated the order will be according to Joint Orders and Coordinate Orders. For example, get a single joint position with @getJointPosition(joint_id_t jointid, float& position)@ or get a vector of them using @getJointPositions(bodypart_id_t bodypart, vector<float>& positions)@.
 
 h1(#jointorders). Joint Orders
 
