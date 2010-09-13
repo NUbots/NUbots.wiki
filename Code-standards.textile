@@ -20,8 +20,8 @@ table{border:1px solid black}.
 
 h1. Doxygen
 
-Single line brief comments have the form:
+Single line brief Doxygen comments have the form:
 @//! My brief comment@
 
-Multiple line comments have the form:
-@/*! My multiline comment */@
+Longer Doxygen comments have the form:
+@/*! My longer comment */@
