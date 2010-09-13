@@ -8,9 +8,9 @@ h1. How do I Sense Something?
 
 p. Everything that is sensed is put into a NUSensorsData. There is a (single) NUSensorsData instance available to each module. 
 
-You can extract data from the class using the get methods, where a vector is updated the order will be according to [Joint Orders] and [Coordinate Orders]. For example, get a single joint position with @getJointPosition(joint_id_t jointid, float& position)@ or get a vector of them using @getJointPositions(bodypart_id_t bodypart, vector<float>& positions)@.
+You can extract data from the class using the get methods, where a vector is updated the order will be according to [[Joint Orders|Sensors and Actionators#jointorders]] and [[Coordinate Orders|Sensors and Actionators#coordorders]]. For example, get a single joint position with @getJointPosition(joint_id_t jointid, float& position)@ or get a vector of them using @getJointPositions(bodypart_id_t bodypart, vector<float>& positions)@.
 
-h1. Joint Orders
+h1(#jointorders). Joint Orders
 
 p. As joint data is stored in vectors, you need to know the order of joints in the vector. The joints are ordered according to the following rules:
 * Top to Bottom
@@ -21,7 +21,7 @@ p. The degrees of freedom for each joint are then ordered as
 
 p. For example, the joint order might be HeadPitch, LShoulderRoll, LShoulderPitch, RShoulderRoll, RShoulderPitch, TorsoYaw, LHipRoll, LHipPitch, RHipRoll, RHipPitch.
 
-h1. Coordinate Orders
+h1(#coordorders). Coordinate Orders
 
 p. As sensor data is stored in vectors, you need to know the order coordinates are stored in vectors. The order follows from the standard coordinate system.
 * [x, y, z] for cartesian sensors (accelerometer)
