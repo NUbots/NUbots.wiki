@@ -1,0 +1,20 @@
+h1. Units
+
+The metric units used in the code are as follows.
+
+table{border:1px solid black}.
+{background:#ddd}.|Measurement|Units|
+|Distance|cm|
+|Velocity|cm/s|
+|Acceleration|cm/s/s|
+|Angle|Radians|
+|Anglular Velocity|Radians/s|
+|Force|Newtons|
+|Temperature|°C|
+|Gain|0-100%|
+|Colour|RGB|
+|Voltage|Volts|
+|Current|Amps|
+|Power|Watts|
+|Energy|Joules|
+|Switch Values|0(Off)-1(On)|
