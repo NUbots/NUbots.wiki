@@ -1,3 +1,15 @@
+h1. How do I Actionate Something?
+
+p. Everything is actionated using a NUActionatorsData. There is a (single) NUActionatorsData instance that is passed around between modules, each module adds actions it wants performed. Once all modules have completed, the actions are processed.
+
+p. There are only a few functions needed to add actions to NUActionatorsData. For example, @addJointPosition(joint_id_t jointid, double time, float position, float velocity, float gain)@ and @addJointPositions(bodypart_id_t partid, double time, const vector<float>& positions, const vector<float>& velocities, const vector<float>& gains);@ are used to move the joints, with the former changing only a single joint, and the latter specify an action for every joint in a body part.
+
+h1. How do I Sense Something?
+
+p. Everything that is sensed is put into a NUSensorsData. There is a (single) NUSensorsData instance available to each module. 
+
+You can extract data from the class using the get methods, where a vector is updated the order will be according to [Joint Orders] and [Coordinate Orders]. For example, get a single joint position with @getJointPosition(joint_id_t jointid, float& position)@ or get a vector of them using @getJointPositions(bodypart_id_t bodypart, vector<float>& positions)@.
+
 h1. Joint Orders
 
 p. As joint data is stored in vectors, you need to know the order of joints in the vector. The joints are ordered according to the following rules:
