@@ -22,6 +22,12 @@ Some systems may also require the header files to be placed into the include dir
 
 [zlibSite]http://www.zlib.net/
 
+h2. "Boost C++ Libraries":boostSite
+
+The boost c++ libraries are required and may need to be installed. Information is available on the "*Boost Libraries web page*":boostSite. Please install them to the default locations and hopefully everything should work ok.
+
+[boostSite]http://www.boost.org/
+
 h1. Compiling the Code
 
 The NUview program can be compiled using the "Qt Creator IDE":http://qt.nokia.com/products/developer-tools?currentflipperobject=821c7594d32e33932297b1e065a976b8. Simply load the .pro project file and compile.
