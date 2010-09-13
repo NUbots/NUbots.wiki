@@ -35,7 +35,7 @@ We use gnu tools to compile the code. In particular we use gnu make, ssh and scp
 # Make, available "here":http://gnuwin32.sourceforge.net/downlinks/make.php
 # OpenSSH, available "here":http://sshwindows.sourceforge.net/download/
 
-Once these have been installed you need to put the GnuWin32/bin directory on your system path. You also need to copy the ssh and scp binaries installed by OpenSSH into GnuWin32/bin.
+Once these have been installed you need to put the GnuWin32/bin directory on your system path.
 
 [gnutoolsSite]http://gnuwin32.sourceforge.net/packages.html
 
