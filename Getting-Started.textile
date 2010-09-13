@@ -1,0 +1,29 @@
+h1. Getting the Source Code
+# Create an account on github.
+# Install "*Git*":http://git-scm.com/ on you computer.
+# Generate a public key. This can be done by either:
+**  Using Git Gui and going to *Help* -> *Show SSH Key* and clicking on the *Generate Key* Button.
+**  Following the instructions found "*Here*":http://github.com/guides/providing-your-ssh-key.
+# Copy this key and add it to your profile.
+# Clone the repository using the Clone address on the projects web page.
+
+h1. Required Programs
+
+h2. "Qt SDK":QtSite
+
+The "Qt SDK":QtSite has been used to develop the NUview program used for debugging and offline development of the robot software. This allows the program to be built on Mac OS X, Windows and Linux. Therefore the applicable "Qt SDK Software":QtSite for your platform should be installed to compile it.
+
+[QtSite]http://qt.nokia.com/
+
+h2. "zlib":zlibSite
+
+The "zlib library":zlibSite is used by our software for compression. Many computers already have this library installed and will work without any problems. However if this is not the case, the source code and zlib libraries for your platform are available from "*Here*":zlibSite.
+
+[zlibSite]http://www.zlib.net/
+
+h1. Compiling the Code
+
+The NUview program can be compiled using the "Qt Creator IDE":http://qt.nokia.com/products/developer-tools?currentflipperobject=821c7594d32e33932297b1e065a976b8. Simply load the .pro project file and compile.
+
+h1. Other Notes
+* The *diagona.zip* file found in the *Install* directory must be extracted into the *NUview* folder as it contains icons used in the program. In windows this can be done by running the *Install\windows_install.bat* file.
