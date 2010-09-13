@@ -7,8 +7,8 @@ table{border:1px solid black}.
 |Distance|cm|
 |Velocity|cm·s[^-1^]|
 |Acceleration|cm·s[^-2^]|
-|Angle|Radians|
-|Anglular Velocity|Radians·s[^-1^]|
+|Angle|rad|
+|Anglular Velocity|rad·s[^-1^]|
 |Force|Newtons|
 |Temperature|°C|
 |Gain|0-100%|
