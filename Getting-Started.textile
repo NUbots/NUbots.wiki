@@ -28,9 +28,39 @@ The boost c++ libraries are required and may need to be installed. Information i
 
 [boostSite]http://www.boost.org/
 
+h2. "GnuWin32 Tools":gnutoolsSite
+
+We use gnu tools to compile the code. In particular we use gnu make, ssh and scp. If you are using a windows machine you will need to install the following
+# CoreUtils, available "here":http://gnuwin32.sourceforge.net/downlinks/coreutils.php
+# Make, available "here":http://gnuwin32.sourceforge.net/downlinks/make.php
+# OpenSSH, available "here":http://sshwindows.sourceforge.net/download/
+
+Once these have been installed you need to put the GnuWin32/bin directory on your system path. You also need to copy the ssh and scp binaries installed by OpenSSH into GnuWin32/bin.
+
+[gnutoolsSite]http://gnuwin32.sourceforge.net/packages.html
+
 h1. Compiling the Code
 
-The NUview program can be compiled using the "Qt Creator IDE":http://qt.nokia.com/products/developer-tools?currentflipperobject=821c7594d32e33932297b1e065a976b8. Simply load the .pro project file and compile.
+h2. NAOWebots
+* @make NAOWebots@ to compile code for the NAOWebots. The binary is automatically copied into the appropriate directory of webots. 
+* @make NAOWebotsConfig@ to configure the build for the NAOWebots.
+* @make NAOWebotsClean@ to clean the build for the NAOWebots.
+* @make NAOWebotsVeryClean@ to delete the entire build directory for the NAOWebots.
 
-h1. Other Notes
-* The *diagona.zip* file found in the *Install* directory must be extracted into the *NUview* folder as it contains icons used in the program. In windows this can be done by running the *Install\windows_install.bat* file.
+h2. NAO
+
+If your machine runs a flavour of linux then the following commands are all you need
+* @make NAO@ to compile code for the NAO. We sure to have Aldebaran's SDK and crosstoolchain installed on the machine. Furthermore, you can upload the binary to the robot with @make NAO robot=robotip@.
+* @make NAOConfig@ to configure the build for the NAO.
+* @make NAOClean@ to clean the build for the NAO.
+* @make NAOVeryClean@ to delete the entire build directory for the NAO.
+
+If your machine runs Mac OS or Windows then you will need to compile the code on an external linux machine. To do this is easy provided you have gnu tools installed.
+* @make NAO vm=vmip user=username robot=robotip@ to compile code for the NAO. The parameter user is optional, and should specify the username required to log into the external machine. The parameter robot is also optional, if it is missing the binary is not uploaded to the robot.
+* @make NAOConfig vm=vmip user=username@ to configure the build for the NAO.
+* @make NAOClean vm=vmip user=username@ to clean the build for the NAO.
+* @make NAOVeryClean vm=vmip user=username@ to delete the entire build directory for the NAO.
+
+h2. NUView
+
+The NUview program can be compiled using the "Qt Creator IDE":http://qt.nokia.com/products/developer-tools?currentflipperobject=821c7594d32e33932297b1e065a976b8. Simply load the .pro project file and compile.
