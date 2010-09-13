@@ -1,3 +1,27 @@
+* [9/6/2010] <b> Media Release</b>
+<p> <p>
+
+* [8/6/2010] <b> Photo Shoot</b>
+<p> In assistance to the Faculty's marketing department, the NAOs were used for a photoshoot which will feature in up-comming media releases, websites, and informational pamphlets for the university.</p>
+
+* [8/6/2010] <b> Kotara Public School Visit </b>
+<p> </p>
+
+* [6/6/2010 - 8/6/2010] <b> Project Presentation </b>
+<p> Presentations on projects related to Robotics and  Robocup were presented. These included the Vision system, multiple model unscented kalman filters, particle filters, and robot detection.</p>
+
+* [8/6/2010] <b> Kotara Public School Visit </b>
+<p> </p>
+
+* [29/5/2010] <b>NAO Robot Soccer Practice Game: </b>
+<p> </p>
+
+* [18/5/2010] <b> Tamworth Careers Market</b>
+<p> Tamworth Careers market was a regional event which invited school leavers, spanning the New England district. Over 50 stalls were at the tamworth entertainment centre promoting their trade, or career paths. The NUbots assisted The University of Newcastle, Engineering facultys marketing department, through a display of interactive robotics, and robot demonstrations through out the day. These robots consisted of the Sony AIBOs and the Aldebaran NAOs. The display attracted plenty of attention, which consequently resulted in a lengthy radio interview with the teams deputy leader.</p>
+
+* [18/5/2010] <b> Singleton Try-a-Trade</b>
+<p></p>
+
 * [6/5/2010] <b>Barker College Visit</b>
 <p>  Associated NUbots student project member, Kenny Hong presents AIBOs in a promotion of School of Engineering and Computer Science at Barker College in North Sydney</p>
 
