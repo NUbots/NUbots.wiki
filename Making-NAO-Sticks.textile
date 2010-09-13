@@ -1,11 +1,12 @@
 h1. Changes required to default image
 
 There are several changes that need to be made to the default image supplied by Aldebaran
-# @/etc/hostname@ should be set to @nubot{num}@ where num is the player number for the robot that you put the stick in. Numbers for 1-5 are reserved for game sticks, where numbers 4 and 5 are substitute players. Sticks for testing purposes should have a player number starting from 6.
+# Use the NAO's webpage to change the password, and change the robot's name to @nubotN@ where N is the player number. It is also easy to setup the wireless using the webpage.
 # You will need to make a bunch of files and directories
 ** @/home/nao/naoqi/lib/naoqi@ this is where libnubot.so needs to go.
 ** @/home/nao/naoqi/preferences/autoload.ini@ this is where we tell naoqi which modules to load. Start by making a copy of @/opt/naoqi/preferences/autoload.ini@. At the very least you need to add nubot as the last module.
-# You can setup the network easily using the NAO's webpage.
+** @/home/nao/nubot/@ this is where our config files go. The @/home/nao/nubot/Config@ directory is stored in the repository, however, the binary files are not.
+# You will need to copy the ssh keys to @/home/nao/.ssh/authorized_keys2@
 
 h1. Copying a stick
 
