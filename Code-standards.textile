@@ -20,8 +20,46 @@ table{border:1px solid black}.
 
 h1. Doxygen
 
-Single line brief Doxygen comments have the form:
-@//! My brief comment@
+Single line brief Doxygen comments for variable have the form:
+@//!< A brief description for variable@
 
 Longer Doxygen comments have the form:
 @/*! My longer comment */@
+
+A function should be documented:
+
+bc.. /*! @brief Description of function
+
+    Long description of the function.
+ 
+    @param variable description of input
+    @return description of return value
+ */
+
+p. Every file should have the following Doxygen header:
+
+bc.. /*! @file filename.h
+    @brief A brief description of file
+ 
+    @class ClassName
+    @brief A brief description of ClassName
+ 
+    A longer description of the class. This is optional, but should be included.
+
+    @author Jason Kulk
+ 
+  Copyright (c) 2009 Jason Kulk
+ 
+    This file is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This file is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with NUbot.  If not, see <http://www.gnu.org/licenses/>.
+*/
