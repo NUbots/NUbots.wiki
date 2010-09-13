@@ -9,6 +9,7 @@ table{border:1px solid black}.
 |Acceleration|cm·s[^-2^]|
 |Angle|rad|
 |Anglular Velocity|rad·s[^-1^]|
+|Anglular Acceleration|rad·s[^-2^]|
 |Force|Newtons|
 |Temperature|°C|
 |Gain|0-100%|
