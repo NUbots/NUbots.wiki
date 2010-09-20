@@ -1,7 +1,7 @@
 * [16/9/2010] <b>Dr Manuel Olivaries [Lab Visit]</b> 
 <p>Manuel Olivares is Electronic Engineer from the Universidad Técnica Federico Santa María, Valparaíso, Chile, and Ph.D from the Universidad Politécnica de Valencia, Spain, in 1995 and 2001 respectively. Since 1990 he is with the academic control group in the Electronics Department, and currently Assistant Professor. Since 2001, Manuel is the internship and industry liaison coordinator. He also has participated in many industrial automation projects.  Dr Manuel Olivaries gave a presentation followed by a tour of the Newcastle Robotics Laboratory.</p>
 
-* [8/9/2010] <b>Mahendra Piraveenan \& Oliver Obst [Lab Visit]</b>
+* [8/9/2010] <b>Mahendra Piraveenan & Oliver Obst [Lab Visit]</b>
 <p>Mahendra Piraveenan has recently submitted his Ph.D thesis titled 'Topological analysis of complex networks using assortativity'. His research interests include Complex networks, biological networks, graph theory, bio-informatics, distributed systems and multi agent systems. Mahendra Piraveena gave a presentation followed by a tour of the Newcastle Robotics Laboratory.</p>
 
 * [31/8/2010]<b> Lab Visit: A/Prof Michael Heimlich </b>
