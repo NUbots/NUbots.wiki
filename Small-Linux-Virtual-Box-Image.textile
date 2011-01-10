@@ -15,7 +15,7 @@ Now we have an _awesome_ Linux OS, we need to set up Aldebaran's SDK and the cro
 # Add the @export AL_DIR=/home/robocup/naoqi@ to your .profile.
 
 Now we need to install the following things to work with the code
-# Install cmake with @sudo aptitude install cmake cmake-curse-gui@
+# Install cmake with @sudo aptitude install cmake cmake-curses-gui@
 
 At this stage you have everything you need to compile code for the NAO. The image will be about 2.6GB.
 
