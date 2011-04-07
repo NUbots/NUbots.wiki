@@ -1,6 +1,19 @@
-Welcome to the NUbot's robocup wiki!
 
-Hopefully, we will use it ;)
+[[To do List]]
+"Issues":http://github.com/nubots/robocup/issues
+
+Information New Team Members
+[[Getting Started]]
+[[System Overview]]
+[[Sensors and Actionators]] 
+[[Code Standards]]
+
+NAO Specific
+"Setting up a Cross-Compiler for the NAO":https://github.com/nubots/robocup/wiki/Small-Linux-Virtual-Box-Image
+[[Making NAO Sticks]]
+
+Administration
+[[Marketing and Other Activities]]
 
 For more information about the NUbots: Visit:
  <a href="http://robots.newcastle.edu.au">NUbots Website</a>
