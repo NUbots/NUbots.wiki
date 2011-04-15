@@ -8,5 +8,6 @@ This page is not for issues with the existing code; use github's [issue](http://
 
 * Goal keeper scripts need to be checked and changed for the new robots. We probably need a few new ones now that diving is becoming common in the league.
  
+* Sensors check during on start up.
 
 
