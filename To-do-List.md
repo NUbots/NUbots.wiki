@@ -10,4 +10,7 @@ This page is not for issues with the existing code; use github's [issue](http://
  
 * Sensors check during on start up.
 
+* Incorporate new lines and centre circle detection.
 
+* Incorporate camera calibration module.
+ 
