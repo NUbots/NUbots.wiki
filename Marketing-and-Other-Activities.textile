@@ -1,8 +1,8 @@
 * [7/5/2011] <b>NUbots win the Australian Open </b>
-<p>NUbots win the Australian open held at UNSW, 4-0.
+<p>NUbots win the Australian open held at UNSW, 4-0. From currently four Australian teams (Griffiths Univ., Univ. of Newcastle, UNSW, UTS) only the NUbots and rUNSWift were ready to play and entered the competition. The NUbot team is comprised of four postgraduate and two undergraduate students as well as four Nao Aldebaran humanoid robots.
 Videos can be seen on youtube:
-First half: http://www.youtube.com/watch?v=KZ-VBH9_saI
-Second half: http://www.youtube.com/watch?v=QFQVKQmKr7s </p>
+"First Half":http://www.youtube.com/watch?v=KZ-VBH9_saI
+"Second half":http://www.youtube.com/watch?v=QFQVKQmKr7s </p>
 
 * [2/5/2011] <b>JJL Overseas Education Visit</b>
 <p>NUbots gave a 30 minute robotics demonstration to 12 visitors from JJL Overseas education. </p>
