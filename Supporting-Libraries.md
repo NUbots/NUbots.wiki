@@ -1,0 +1,1 @@
+OpenCV is used during the robot vision process.  Instructions for building an atom optimized openCV library can be found here: [http://www.xlsoft.com/jp/products/intel/perflib/ipp/lin60/ippstart_lin.htm](http://www.xlsoft.com/jp/products/intel/perflib/ipp/lin60/ippstart_lin.htm)
