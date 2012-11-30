@@ -14,6 +14,7 @@ NAO Specific
 Darwin Specific
 [[Darwin Documentation]]
 [[Darwin Firmware Upgrade]]
+[[Darwin Motor Replacement Guide]]
 
 Overhead Cameras
 [[Camera Software]]
