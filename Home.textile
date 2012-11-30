@@ -12,6 +12,7 @@ NAO Specific
 [[Making NAO Sticks]]
 
 Darwin Specific
+[[Darwin Documentation]]
 [[Darwin Firmware Upgrade]]
 
 Overhead Cameras
