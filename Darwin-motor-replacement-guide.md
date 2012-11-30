@@ -1,7 +1,6 @@
 # How to replace a DARwIn-OP motor
 
-## Assuming replacement motor taken from robot with same firmware
-## version (i.e. not out-of-box)
+### Assuming replacement motor taken from robot with same firmware version (i.e. not out-of-box)
 
 1. Note the physical ID (on sticker) of the motor to be replaced, and that with which it will be
 replaced.
