@@ -1,5 +1,5 @@
 # THE CONFIGURATION SYSTEM
-The NUbots' Configuration System (The Config System) is a persistent, strongly-typed, key-value store primarily intended for the consolidation and centralization of the NUBots' configuration data.
+The NUbots' Configuration System (The Config System) is a persistent, strongly-typed, tree structured, key-value store primarily intended for the consolidation and centralization of the NUBots' configuration data.
 
 ## INTERFACE
 A single `ConfigManager` instance resides on the `NUBlackboard`.
