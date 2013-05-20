@@ -7,6 +7,9 @@ Information New Team Members
 [[Sensors and Actionators]] 
 [[Code Standards]]
 
+Module Documentation
+[[The-Configuration-System]]
+
 NAO Specific
 "Setting up a Cross-Compiler for the NAO":https://github.com/nubots/robocup/wiki/Small-Linux-Virtual-Box-Image
 [[Making NAO Sticks]]
