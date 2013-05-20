@@ -271,8 +271,9 @@ Examples of missing checks are:
 * Creating parameters whose paths contain the names of existing parameters.
 * Reading interim paths as parameters (although this will almost always fail anyway).
 * Storing parameter names containing dots.
+* Setting a range on a parameter whose current value does not satisfy the new range.
 
-Most of these checks would attempt to enforce the requirement that all parameters should always be leaf nodes of the config tree (this isn't an essential requirement in the long run, however it's currently very unsafe to not meet this requirement).
+Some of these checks would just attempt to enforce the requirement that all parameters should always be leaf nodes of the config tree (this isn't an essential requirement in the long run, however it's currently very unsafe to not meet this requirement).
 
 ***
 
