@@ -1,2 +1,2 @@
-Can be obtained with `apt-get install` (on Ubuntu 13.04):
+Can be obtained with `sudo apt-get install <package-name>` (on Ubuntu 13.04):
 * libboost1.49-dev
