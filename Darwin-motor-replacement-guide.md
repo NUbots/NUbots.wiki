@@ -28,7 +28,7 @@ offender is the joint limits, which, at the time of writing, should be set to ap
 4096]
 16. If settings are inconsistent, edit the field entry. Some fields (such as joint limits) misbehave
 in this utility, and must be configured using the dxl_monitor
-17. SSH onto the robot (ssh darwin@IPADDRESS)
-18. cd /darwin/Linux/projects/dxl_monitor/
-19. ./dxl_monitor
-20. Select the new motor – id [ID] – and set the appropriate values (HELP for help)
+17. SSH onto the robot (`ssh darwin@IPADDRESS`)
+18. `cd /darwin/Linux/projects/dxl_monitor/`
+19. `./dxl_monitor`
+20. Select the new motor – `id <ID>` – and set the appropriate values (HELP for help)
