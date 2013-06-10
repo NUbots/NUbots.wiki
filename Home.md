@@ -1,6 +1,6 @@
 ###  Miscellneous
 * [[To do List]]
-* "Issues":http://github.com/nubots/robocup/issues
+* ["Issues"](http://github.com/nubots/robocup/issues)
 
 ### Requirements
 * [[Build Dependencies]]
