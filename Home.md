@@ -18,6 +18,7 @@
 * [[Darwin Documentation]]
 * [[Darwin Firmware Upgrade]]
 * [[Darwin Motor Replacement Guide]]
+* [[MX Motor Calibration Guide]]
 
 ### NAO Specific
 * ["Setting up a Cross-Compiler for the NAO"](https://github.com/nubots/robocup/wiki/Small-Linux-Virtual-Box-Image)
