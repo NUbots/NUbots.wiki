@@ -18,7 +18,7 @@
 * [[Darwin Documentation]]
 * [[Darwin Firmware Upgrade]]
 * [[Darwin Motor Replacement Guide]]
-* [[MX Motor Calibration Guide]]
+* [MX Motor Calibration Guide](http://support.robotis.com/en/software/roboplus/dynamixel_wizard/mx_calibration.htm)
 
 ### NAO Specific
 * ["Setting up a Cross-Compiler for the NAO"](https://github.com/nubots/robocup/wiki/Small-Linux-Virtual-Box-Image)
