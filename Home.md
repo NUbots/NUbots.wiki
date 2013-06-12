@@ -1,4 +1,4 @@
-###  Miscellneous
+###  Miscellaneous
 * [[To do List]]
 * ["Issues"](http://github.com/nubots/robocup/issues)
 
