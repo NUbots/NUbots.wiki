@@ -1,3 +1,5 @@
+Welcome to the NUbots wiki!
+
 ###  Miscellaneous
 * [[To do List]]
 * ["Issues"](http://github.com/nubots/robocup/issues)
@@ -29,8 +31,6 @@
 
 ### Administration
 * [[Marketing and Other Activities]]
-
-***
 
 For more information about the NUbots, visit:
  <a href="http://robots.newcastle.edu.au">NUbots Website</a>
