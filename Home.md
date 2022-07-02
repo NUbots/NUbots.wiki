@@ -1,4 +1,4 @@
-Welcome to the NUbots wiki!
+Welcome to the NUbots wiki! This wiki is very old and is left here for posterity. Please go to [NUbook](https://nubook.nubots.net/) if you are looking for up-to-date information.
 
 ###  Miscellaneous
 * [[To do List]]
